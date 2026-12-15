@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="laba2_cycleVS/laba2_cycleVS.vcxproj" />
+  <Project Path="laba2_cycleVS/laba2_cycleVS.vcxproj" Id="4cfd0817-0b26-422b-8b94-046b8fb85d94" />
 </Solution>
